@@ -1,7 +1,7 @@
 -- AudioImport Plugin for grandMA3
 -- Search a user-defined folder for audio files and import them into the grandMA3 sounds library.
 
-local AUDIO_EXT = { wav=true, mp3=true, ogg=true, aiff=true, aif=true, flac=true, m4a=true }
+local AUDIO_EXT = { wav=true, mp3=true, ogg=true }
 local PAGE_SIZE = 25
 
 -- ───────────────────────────────────────────────────────────── helpers ──────

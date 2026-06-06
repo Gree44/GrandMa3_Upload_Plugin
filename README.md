@@ -17,12 +17,9 @@ Searches a folder for audio files and copies the selected file into the grandMA3
 | **Chooser** | Radio list of matching files, 25 per page — Next/Prev Page, New Search, Change Folder |
 | **Import** | Selected file is copied to the grandMA3 sounds folder. Confirms before overwrite |
 
-Search folder is saved between runs. Supported formats: `wav mp3 ogg aiff flac m4a`
+Search folder is saved between runs. Supported formats: `wav mp3 ogg`
 
-## Paths (resolved automatically)
-
-- **Windows:** `%PROGRAMDATA%\MALightingTechnology\gma3_x.y.z\shared\media\sounds`
-- **macOS:** `~/MALightingTechnology/gma3_x.y.z/shared/media/sounds`
+The plugin automatically finds the correct grandMA3 sounds folder to copy files into (the path includes the software version number and differs by OS), so you don't have to locate it manually.
 
 ## Requirements
 
